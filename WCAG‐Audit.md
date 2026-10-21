@@ -5,7 +5,7 @@ Lighthouse Accessibility test
 
 ## Score
 
-![Lighthouse score]
+Lighthouse score:
 <img width="1508" height="839" alt="Scherm­afbeelding 2026-10-21 om 09 13 35" src="https://github.com/user-attachments/assets/bfc72a18-59ca-4c0f-a408-ed9de3dfaa39" />
 
 De website scoort **96** op toegankelijkheid. Dat is een hoge score, maar het betekent niet automatisch dat de website goed toegankelijk is. Lighthouse kan namelijk maar een deel van de problemen automatisch vinden. Er zal ook handmatig gekeken moeten worden naar de website. 
